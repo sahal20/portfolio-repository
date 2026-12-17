@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammed Sahal Ameen | Aspiring DevOps & Cloud Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">sahal@devops:~$</div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Tech Stack</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <span class="badge">● Open to DevOps & Cloud Engineer Roles</span>
+        <h1>Muhammed Sahal Ameen</h1>
+        <p>
+          Aspiring DevOps Engineer with a B.Tech in Computer Science from IES College of Engineering. Experienced in CI/CD automation, Infrastructure as Code, container orchestration, and cloud observability.
+        </p>
+        <div class="btn-group">
+          <a href="#projects" class="btn btn-primary">Explore Pipelines</a>
+          <a href="https://github.com/yourusername" target="_blank" class="btn btn-secondary">GitHub Profile</a>
+        </div>
+      </div>
+
+      <div class="terminal">
+        <div class="terminal-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="terminal-title">bash — sahal@aws-ec2</span>
+        </div>
+        <div class="terminal-body" id="terminalOutput">
+          <div><span class="cmd">$ whoami</span></div>
+          <span class="out">muhammed-sahal-ameen (DevOps & Cloud Engineer)</span>
+
+          <div><span class="cmd">$ kubectl get nodes</span></div>
+          <span class="out">eks-worker-01 &nbsp;&nbsp;Ready &nbsp;&nbsp;v1.31</span>
+
+          <div><span class="cmd">$ terraform validate</span></div>
+          <span class="out" style="color:#10b981;">Success! The configuration is valid.</span>
+
+          <div><span class="cmd">$ status</span> <span class="cursor">_</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>
+          I am a Computer Science graduate focused on automating software delivery and building resilient cloud infrastructure. My core workflow spans provisioning infrastructure with <strong>Terraform</strong> on <strong>AWS</strong>, orchestrating workloads in <strong>Kubernetes</strong>, automating deployments through <strong>Git, GitHub, and Jenkins CI/CD</strong>, and maintaining system reliability on <strong>Linux</strong> using <strong>Prometheus & Grafana</strong>.
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="section-header">
+        <h2>DevOps & Cloud Stack</h2>
+        <div class="filter-group" id="skillFilters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="cicd">CI/CD & SCM</button>
+          <button class="filter-btn" data-filter="cloud">Cloud & IaC</button>
+          <button class="filter-btn" data-filter="ops">Containers & Monitoring</button>
+        </div>
+      </div>
+
+      <div class="skills-grid" id="skillsGrid">
+        <div class="skill-pill" data-category="cicd"><span>&gt;</span> Git</div>
+        <div class="skill-pill" data-category="cicd"><span>&gt;</span> GitHub & Webhooks</div>
+        <div class="skill-pill" data-category="cicd"><span>&gt;</span> Jenkins CI/CD</div>
+        <div class="skill-pill" data-category="cloud"><span>&gt;</span> AWS (EC2, S3, IAM, VPC)</div>
+        <div class="skill-pill" data-category="cloud"><span>&gt;</span> Terraform (IaC)</div>
+        <div class="skill-pill" data-category="ops"><span>&gt;</span> Kubernetes (K8s)</div>
+        <div class="skill-pill" data-category="ops"><span>&gt;</span> Prometheus</div>
+        <div class="skill-pill" data-category="ops"><span>&gt;</span> Grafana</div>
+        <div class="skill-pill" data-category="ops"><span>&gt;</span> Linux Administration</div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Featured DevOps Projects</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>End-to-End CI/CD Website Deployment</h3>
+          <p>
+            Built an automated deployment pipeline using GitHub Webhooks and Jenkins to test, package, and deploy a production web application onto AWS infrastructure with zero manual intervention on every push.
+          </p>
+          <div class="tags">
+            <span class="tag">Jenkins</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">AWS</span>
+            <span class="tag">Linux</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>AWS Infrastructure Provisioning with Terraform</h3>
+          <p>
+            Authored reusable Terraform modules to provision VPC networking, security groups, and EC2 compute instances, ensuring repeatable and version-controlled cloud environments.
+          </p>
+          <div class="tags">
+            <span class="tag">Terraform</span>
+            <span class="tag">AWS</span>
+            <span class="tag">Git</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Kubernetes Cluster & Observability Stack</h3>
+          <p>
+            Deployed containerized services on Kubernetes and integrated Prometheus scraping with custom Grafana dashboards to monitor CPU, memory, pod health, and latency metrics in real time.
+          </p>
+          <div class="tags">
+            <span class="tag">Kubernetes</span>
+            <span class="tag">Prometheus</span>
+            <span class="tag">Grafana</span>
+            <span class="tag">Linux</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <h2>Education</h2>
+      <div class="card">
+        <h3>Bachelor of Technology (B.Tech) in Computer Science</h3>
+        <p><strong>IES College of Engineering</strong></p>
+        <p class="subtext">Core foundations in Operating Systems, Computer Networks, Linux Systems, and Software Engineering.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Get In Touch</h2>
+      <div class="card contact-card">
+        <p>Open to DevOps Engineer, Cloud Engineer, and Site Reliability roles.</p>
+        <div class="contact-links">
+          <div><strong>Email:</strong> <a href="mailto:sahal@example.com" id="emailText">sahal@example.com</a> <button class="copy-btn" id="copyEmailBtn">Copy</button></div>
+          <div><strong>GitHub:</strong> <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></div>
+          <div><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/yourusername" target="_blank">linkedin.com/in/yourusername</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Muhammed Sahal Ameen &bull; Automated & Deployed via CI/CD
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
